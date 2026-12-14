@@ -1,0 +1,6 @@
+ALTER TABLE identity.users
+ADD COLUMN role VARCHAR(30) NOT NULL DEFAULT 'CASHIER';
+
+ALTER TABLE identity.users
+ADD CONSTRAINT chk_staff_role
+CHECK (role IN ('CASHIER'));
