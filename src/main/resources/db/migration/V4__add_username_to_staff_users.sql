@@ -1,0 +1,2 @@
+ALTER TABLE identity.users
+ADD COLUMN username VARCHAR(30) COLLATE "C" NOT NULL UNIQUE;

@@ -1,0 +1,3 @@
+
+ALTER TABLE identity.users
+ALTER COLUMN email DROP NOT NULL;
